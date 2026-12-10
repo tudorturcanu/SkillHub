@@ -29,6 +29,7 @@ let package = Package(
                 "Info.plist",
                 "App/SkillKitApp.swift",
                 "SkillKit.entitlements",
+                "SkillKitDirect.entitlements",
                 "SkillKitLocalRelease.entitlements",
                 "Resources/PrivacyInfo.xcprivacy",
                 "Resources/Assets.xcassets"
