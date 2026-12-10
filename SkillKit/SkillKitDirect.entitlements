@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!--
+	Direct-distribution builds (Debug, Release / Developer ID) run outside the
+	App Sandbox so Interactive Agent Chat and SSH Remote VM Syncing can launch
+	the user's CLIs and read ~/.ssh and shell profiles. The App Store build
+	uses SkillKit.entitlements (sandboxed) and compiles those features out.
+	-->
+	<key>com.apple.security.app-sandbox</key>
+	<false/>
+</dict>
+</plist>
